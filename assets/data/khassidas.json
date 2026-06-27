@@ -1,0 +1,20 @@
+[
+  {
+    "id": "la-ine-shakartum",
+    "title": "La ine shakartum",
+    "author": "Serigne Touba (Cheikh Ahmadou Bamba)",
+    "pdfAsset": "assets/data/khassidas/la_ine_shakartum.pdf"
+  },
+  {
+    "id": "wal-baladou-tayib",
+    "title": "Wal Baladou Tayib",
+    "author": "Serigne Touba (Cheikh Ahmadou Bamba)",
+    "pdfAsset": "assets/data/khassidas/wal_baladou_tayib.pdf"
+  },
+  {
+    "id": "yazal-hantaya",
+    "title": "Yazal Hantaya",
+    "author": "Serigne Touba (Cheikh Ahmadou Bamba)",
+    "pdfAsset": "assets/data/khassidas/yazal_hantaya.pdf"
+  }
+]
